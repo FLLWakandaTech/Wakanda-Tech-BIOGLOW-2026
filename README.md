@@ -18,9 +18,7 @@ Nosso objetivo é compartilhar não apenas os resultados, mas também o raciocí
 |---|---|
 | **01 — Programação** | Códigos-fonte, algoritmos de controle, funções e lógica de execução. |
 | **02 — Engenharia** | Estrutura do robô, mecanismos, anexos e soluções mecânicas. |
-| **03 — Estratégias** | Planejamento das saídas, combinações de missões e trajetórias. |
-| **04 — Testes e Resultados** | Medições, análises de desempenho, ajustes e evolução do robô. |
-| **05 — Documentação** | Fluxogramas, imagens, diagramas e materiais complementares. |
+| **03 — Projeti de Inovação** | Códigos, engnharia|
 
 ---
 
