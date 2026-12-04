@@ -1,0 +1,6095 @@
+PROGRAMAÇÃO - DIA DO TORNEIO 
+CRONOGRAMA BA - BioGlow 26 27 FINAL (1).xlsx
+ 
+ 
+Categoria	Informação	Detalhes / Horários
+Identificação	Nome do Time	Wakanda Tech
+ 	Número da Equipe	1425
+ 	Ordem na Planilha (#)	26
+ 	Sala de Avaliação	Sala B
+10 de Dezembro de 2026	10:30	1. Treino BB
+ 	10:45	Check-in arena
+ 	11:00	Round Teste B
+ 	14:00	2. Treino CC
+ 	14:15	Check-in arena
+ 	14:30	1. Round C
+ 	15:00	Check-in sala
+ 	15:15	Avaliações Sala B
+11 de Dezembro de 2026	10:00	3. Treino HH
+ 	10:15	Check-in arena
+ 	10:30	2. Round H
+ 	14:30	4. Treino KK
+ 	14:45	Check-in arena
+ 	15:00	3. Round K
+12 de Dezembro de 2026	09:00	Chegada das equipes
+(Cronograma Geral)	10:00	Finais e fechamento de rubricas
+ 	11:30	Almoço
+ 	13:30	Perfilamento das equipes
+ 	14:00	Premiação FLLC
+ 	15:30	Encerramento do dia
+ 
+ 
+SAIDA5 OFICIAL FINAL.llsp3
+ 
+SAIDA6 OFICIAL FINAL.llsp3
+ 
+SAIDA7 OFICIAL FINAL.llsp3
+ 
+FALA BASE PROJETO DE INOVAÇÃO PARA O REGIONAL:
+1. Problemática e pesquisa — Luigi
+“Inspirados pela missão Exploding Seeds, iniciamos nosso processo de descoberta, estudando os mecanismos naturais de dispersão de sementes. Identificamos como problemática a fragmentação de habitats em Camaçari, intensificada pela expansão urbana e industrial, que compromete a conectividade ecológica e dificulta a regeneração da vegetação nativa.
+Definimos nossa pergunta norteadora: como podemos utilizar a tecnologia para favorecer a dispersão de sementes e contribuir para a regeneração da vegetação nativa?
+Consultamos fontes como UFBA, INEMA, MapBiomas e Revista Geotemas, que apresenta um estudo de Santos e Matos identificando 49,76 quilômetros quadrados de floresta regenerada na área rural analisada de Camaçari entre 1990 e 2022. Também conversamos com Ana Vitória, Merolin Freitas e Monique Silva, especialistas na área, aprofundando nossos conhecimentos sobre biologia, dispersão e germinação, e selecionamos a pitanga como espécie de referência.”
+2. Plano de projeto e idealização — Samuel
+“No nosso plano de projeto, pesquisamos tecnologias existentes e, valorizando a inclusão e o trabalho em equipe, desenvolvemos propostas de locomoção, sensoriamento e dispersão, com a participação dos sete integrantes.
+Criamos nossa própria estratégia de desenvolvimento, denominada CORE: custo-benefício, economizando recursos; otimização, aproveitando melhor os componentes; robustez, priorizando resistência e confiabilidade; e eficiência, buscando o melhor desempenho.
+Inicialmente, idealizamos um robô móvel com Raspberry Pi, Arduino e rodas mecanum. Aplicando nossa estratégia CORE, otimizamos a arquitetura retirando o Raspberry Pi e o sistema de locomoção, reduzindo custos, consumo energético e complexidade, e concentrando as funcionalidades no Arduino.”
+3. Engenharia — Alexandre
+“A engenharia do BioCore integra diferentes sensores e mecanismos controlados pelo Arduino UNO R4 WiFi. O DHT11 monitora a temperatura e a umidade do ar, enquanto o sensor capacitivo avalia a umidade do solo, fatores importantes para a germinação.
+O sensor ultrassônico identifica distâncias e obstáculos, o giroscópio fornece informações sobre a orientação do protótipo e o sensor de toque estabelece uma referência para os limites mecânicos.
+Utilizamos dois servomotores: um posiciona e recolhe o sensor de umidade do solo, enquanto o outro controla nosso mecanismo de dispersão, desenvolvido com elementos LEGO SPIKE, formando uma estrutura modular e de fácil manutenção.”
+4. Programação — Marcelo
+“Para o funcionamento do BioCore, desenvolvemos nossa programação em C/C++, no Arduino IDE, utilizando bibliotecas para comunicação, leitura dos sensores e controle dos servomotores.
+O código automatiza o posicionamento do sensor, a coleta e o processamento dos dados, comparando as leituras com os parâmetros ambientais estabelecidos.
+Quando essas condições são atendidas, o dispersor é acionado; caso contrário, permanece fechado. A programação também utiliza a conectividade Wi-Fi do Arduino para transmitir as informações coletadas, integrando o funcionamento físico do protótipo ao nosso sistema de telemetria.”
+5. Inovação e diferencial — Isabel
+“A inovação do BioCore está na integração entre análise ambiental, tomada de decisão automatizada e dispersão direcionada de sementes.
+Desenvolvemos nosso próprio mecanismo de dispersão, condicionado às informações coletadas no ambiente, e criamos um site de telemetria utilizando HTML, CSS e JavaScript.
+Inteiramente desenvolvido pela nossa equipe, o dashboard personalizado permite acompanhar os dados do Arduino em tempo real. Dessa forma, reunimos engenharia, programação, automação e monitoramento em uma solução que utiliza informações ambientais para orientar a dispersão.”
+6. Compartilhamento e evolução — Aleph
+“Durante o desenvolvimento do BioCore, compartilhamos nossa solução com diferentes públicos, buscando contribuições para seu aprimoramento.
+Realizamos testes individuais e integrados, identificando dificuldades nas conexões, inconsistências nas leituras e problemas nos ângulos dos servomotores, que foram corrigidos ao longo do desenvolvimento.
+[Inserir feedback recebido no retorno às especialistas, melhoria implementada e resultado observado.]
+[Inserir feedback dos professores de apresentação, de Diego Fernando e do ENGAJA SESI, destacando as alterações realizadas.]
+A diversão esteve presente em toda essa jornada, enquanto experimentávamos novas possibilidades, superávamos desafios e celebrávamos coletivamente nossas conquistas.”
+7. Impacto e importância — Rafael
+“O BioCore busca gerar impacto ao oferecer uma ferramenta tecnológica acessível para pesquisadores, instituições ambientais e iniciativas de recuperação da vegetação nativa.
+Nossa solução possui potencial para favorecer a regeneração vegetal, a conectividade ecológica e a conservação da biodiversidade, aplicando nossos conhecimentos científicos e tecnológicos à resolução de uma problemática da nossa própria comunidade.”
+ 
+SAÍDA2 OFICIAL FINAL 1.llsp3
+ 
+CIA + DESACELERAÇÃO + PD DIREÇÃO
+async def main():
+    await andar2(79.5)
+    await girar(-6)
+    await anexoe(400, velocidade=200, potencia=90)
+    await andar(-4)
+    await anexoe(-400, velocidade=550, potencia=100)
+    await andar(6)
+    await anexoe(320, velocidade=900, potencia=100)
+    await andar(-2.5)
+    await girarx(58.5)
+    await anexob(500, velocidade=100, potencia=40)
+    await andarl(10)
+    await anexob(-270, velocidade=250, potencia=90)
+    await andar(-8)
+    await girarr(80)
+    await andar3(100)
+ 
+from hub import port, motion_sensor
+ 
+import motor_pair
+ 
+import motor, math
+import runloop
+ 
+import time
+ 
+ 
+# =========================================================
+ 
+# CONFIGURAÇÃO DOS MOTORESsaida4
+ 
+# =========================================================
+ 
+MOTORES = motor_pair.PAIR_1
+ 
+# Motores das rodas
+ 
+# Motor esquerdo = A / Motor direito = E
+ 
+motor_pair.pair(MOTORES, port.A, port.E)
+ 
+# Motores dos anexos
+ 
+PORTA_ANEXO_E = port.F
+ 
+PORTA_ANEXO_B = port.B
+ 
+ 
+# =========================================================
+ 
+# PARAR OS MOTORES
+ 
+# =========================================================
+ 
+async def parar():
+ 
+    motor_pair.stop(MOTORES)
+ 
+    await runloop.sleep_ms(50)
+ 
+ 
+# =========================================================
+ 
+# PROTECAO: TIMEOUT DOS MOVIMENTOS DAS RODAS
+ 
+# =========================================================
+ 
+def tempo_esgotado(inicio_ms, limite_ms):
+ 
+    # ticks_diff evita problemas quando o relogio interno reinicia a contagem.
+ 
+    return time.ticks_diff(time.ticks_ms(), inicio_ms) >= limite_ms
+ 
+ 
+async def abortar_por_timeout(nome, limite_ms):
+ 
+    # Para antes de abortar para nao continuar empurrando a missao.
+ 
+    await parar()
+ 
+    print("TIMEOUT em", nome, "- limite:", limite_ms, "ms")
+ 
+    raise RuntimeError("Movimento interrompido por timeout: " + nome)
+ 
+# =========================================================
+ 
+# MOTORES DOS ANEXOS
+ 
+# =========================================================
+ 
+async def mover_anexo(porta, graus, velocidade, potencia=None, timeout_ms=None):
+    if graus == 0:
+        return
+    if velocidade <= 0:
+        raise ValueError("Velocidade do anexo deve ser positiva")
+ 
+    if potencia is None:
+        # Caminho antigo: nenhuma alteracao na mecanica ja calibrada.
+        await motor.run_for_degrees(porta, graus, velocidade)
+        return
+ 
+    if potencia < 5 or potencia > 100:
+        raise ValueError("Potencia deve estar entre 5 e 100 (%)")
+ 
+    sentido = 1 if graus > 0 else -1
+    alvo = abs(graus)
+    pwm_maximo = int(potencia * 100)# 100% -> 10000
+    pwm = min(pwm_maximo, max(800, int(velocidade * 5)))
+    if timeout_ms is None:
+        # Margem grande: a potencia pode limitar o alcance da velocidade.
+        timeout_ms = max(1500, int(alvo * 3000 / velocidade) + 1000)
+ 
+    motor.reset_relative_position(porta, 0)
+    inicio_ms = time.ticks_ms()
+    ultimo_avanco_ms = inicio_ms
+    ultima_posicao = 0
+ 
+    try:
+        while True:
+            agora_ms = time.ticks_ms()
+            posicao = sentido * motor.relative_position(porta)
+            restante = alvo - posicao
+ 
+            # Tolerancia de 2 graus do eixo do motor.
+            if restante <= 2:
+                break
+ 
+            if time.ticks_diff(agora_ms, inicio_ms) >= timeout_ms:
+                raise RuntimeError("TIMEOUT no motor do anexo")
+ 
+            # Protege contra anexo preso, obstaculo ou potencia insuficiente.
+            if posicao >= ultima_posicao + 2:
+                ultima_posicao = posicao
+                ultimo_avanco_ms = agora_ms
+            elif time.ticks_diff(agora_ms, ultimo_avanco_ms) >= 800:
+                raise RuntimeError("Anexo sem movimento: verificar travamento")
+ 
+            # Pede menos velocidade perto do alvo para reduzir ultrapassagem.
+            zona_frenagem = max(35, int(velocidade * 0.18))
+            velocidade_alvo = velocidade
+            if restante < zona_frenagem:
+                velocidade_alvo = max(45, int(velocidade * restante / zona_frenagem))
+ 
+            # Regulacao PWM: aumenta ou reduz conforme a
+            # velocidade observada, sem passar do teto de potencia.
+            velocidade_atual = sentido * motor.velocity(porta)
+            erro_velocidade = velocidade_alvo - velocidade_atual
+            pwm += int(erro_velocidade)
+            pwm = max(0, min(pwm_maximo, pwm))
+ 
+            motor.set_duty_cycle(porta, int(sentido * pwm))
+            await runloop.sleep_ms(20)
+    finally:
+        # Para tambem em erros, travamentos e timeouts.
+        motor.stop(porta, stop=motor.BRAKE)
+ 
+ 
+async def anexoe(graus, velocidade=150, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_E, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+async def anexob(graus, velocidade=250, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_B, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+ 
+# =========================================================
+ 
+# CALCULAR TEMPO TEÓRICO
+ 
+# =========================================================
+ 
+def calcular_tempo(graus, velocidade=500):
+ 
+    return int((abs(graus) / velocidade) * 1000)
+ 
+ 
+# =========================================================
+ 
+# CURVA PD COM GIROSCÓPIO
+ 
+# =========================================================
+ 
+async def girar(
+ 
+    k,
+ 
+    kp=0.48,
+ 
+    kd=37.5,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=100,
+ 
+    tolerancia=1,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        # Margem larga para que os giros PD calibrados nao sejam cortados cedo.
+ 
+        timeout_ms = 2500 + int(abs(k) * 65)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 360/360# C É UMA CONSTANTE DE ERRO PARA TER MAIS EXATIDÃO NO DIA
+ 
+    angulo = k*c
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    erro_anterior = angulo
+ 
+    leitura_anterior = motion_sensor.tilt_angles()[0] / 10
+ 
+    angulo_acumulado = 0
+ 
+    estavel = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girar", timeout_ms)
+ 
+        leitura = motion_sensor.tilt_angles()[0] / 10
+ 
+        diferenca = leitura - leitura_anterior
+ 
+        # Corrige passagem entre +180 e -180
+ 
+        if diferenca > 180:
+ 
+            diferenca -= 360
+ 
+        elif diferenca < -180:
+ 
+            diferenca += 360
+ 
+        angulo_acumulado += diferenca
+ 
+        leitura_anterior = leitura
+ 
+        erro = angulo - angulo_acumulado
+ 
+        # Confirma chegada ao ângulo
+ 
+        if abs(erro) <= tolerancia:
+ 
+            estavel += 1
+ 
+            if estavel >= 5:
+ 
+                break
+ 
+        else:
+ 
+            estavel = 0
+ 
+        # Controle PD
+ 
+        proporcional = kp * erro
+ 
+        derivativo = kd * (erro - erro_anterior)
+ 
+        controle = proporcional + derivativo
+ 
+        # Velocidade máxima
+ 
+        if controle > velocidade_max:
+ 
+            controle = velocidade_max
+ 
+        elif controle < -velocidade_max:
+ 
+            controle = -velocidade_max
+ 
+        # Velocidade mínima
+ 
+        if abs(controle) < velocidade_min:
+ 
+            if controle > 0:
+ 
+                controle = velocidade_min
+ 
+            elif controle < 0:
+ 
+                controle = -velocidade_min
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(-controle),
+ 
+            int(controle)
+ 
+        )
+ 
+        erro_anterior = erro
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# GIRO RAPIDO NO PROPRIO EIXO
+ 
+# =========================================================
+ 
+async def girarr(k, velocidade=1000, tolerancia=3, timeout_ms=None):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 1800 + int(abs(k) * 40)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(50)
+ 
+    if k == 0:
+ 
+        return
+ 
+    sentido = 1 if k > 0 else -1
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girarr", timeout_ms)
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        if abs(yaw) >= abs(k) - tolerancia:
+ 
+            break
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            -velocidade * sentido,
+ 
+            velocidade * sentido
+ 
+        )
+ 
+        await runloop.sleep_ms(5)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andar(
+    k,
+ 
+    kp_dist=50,
+ 
+    kd_dist=50,
+ 
+    kp_reto=1,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=600,
+ 
+    velocidade_min=200,
+ 
+    desaceleracao=3.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 180)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andar", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# ADIÇÃO
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andarl(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=25,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=150,
+ 
+    velocidade_min=100,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+async def andarr(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=1,
+ 
+    kd_reto=10,
+ 
+    velocidade_max=1000,
+ 
+    velocidade_min=800,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+async def main():
+    await andar(79.5)## 67
+ 
+    await runloop.sleep_ms(100)
+ 
+    yaw, pitch, roll = motion_sensor.tilt_angles()
+    direcao = yaw / 10
+    tolerancia_reto = 0.2
+ 
+    print("Desvio horizontal:", direcao)
+ 
+    if abs(direcao) > tolerancia_reto:
+        await andar(0.3)
+        await girar(-direcao*3)
+ 
+    await anexoe(400, velocidade=200, potencia=90)
+    await andar(-4)
+    await anexoe(-400, velocidade=550, potencia=100)
+    await andar(6)
+    await anexoe(320, velocidade=900, potencia=100)
+    await andar(-2.5)
+    await girar(58.5)
+    await anexob(500, velocidade=100, potencia=40)
+    await andarl(5)
+    await anexob(-270, velocidade=250, potencia=90)
+    await andar(-8)
+    await girarr(80)
+    await andarr(70)
+ 
+runloop.run(main())
+SAIDA5 OFICIAL FINAL!.llsp3
+SAIDA6 OFICIAL FINAL!.llsp3
+SAIDA7 OFICIAL FINAL!.llsp3
+ 
+SAIDA2_FINAL_03.12.llsp3
+ 
+from hub import port, motion_sensor
+ 
+import motor_pair
+ 
+import motor, math
+import runloop
+ 
+import time
+ 
+ 
+# =========================================================
+ 
+# CONFIGURAÇÃO DOS MOTORESsaida4
+ 
+# =========================================================
+ 
+MOTORES = motor_pair.PAIR_1
+ 
+# Motores das rodas
+ 
+# Motor esquerdo = A / Motor direito = E
+ 
+motor_pair.pair(MOTORES, port.A, port.E)
+ 
+# Motores dos anexos
+ 
+PORTA_ANEXO_E = port.F
+ 
+PORTA_ANEXO_B = port.B
+ 
+ 
+# =========================================================
+ 
+# PARAR OS MOTORES
+ 
+# =========================================================
+ 
+async def parar():
+ 
+    motor_pair.stop(MOTORES)
+ 
+    await runloop.sleep_ms(50)
+ 
+ 
+# =========================================================
+ 
+# PROTECAO: TIMEOUT DOS MOVIMENTOS DAS RODAS
+ 
+# =========================================================
+ 
+def tempo_esgotado(inicio_ms, limite_ms):
+ 
+    # ticks_diff evita problemas quando o relogio interno reinicia a contagem.
+ 
+    return time.ticks_diff(time.ticks_ms(), inicio_ms) >= limite_ms
+ 
+ 
+async def abortar_por_timeout(nome, limite_ms):
+ 
+    # Para antes de abortar para nao continuar empurrando a missao.
+ 
+    await parar()
+ 
+    print("TIMEOUT em", nome, "- limite:", limite_ms, "ms")
+ 
+    raise RuntimeError("Movimento interrompido por timeout: " + nome)
+ 
+# =========================================================
+ 
+# MOTORES DOS ANEXOS
+ 
+# =========================================================
+ 
+async def mover_anexo(porta, graus, velocidade, potencia=None, timeout_ms=None):
+    if graus == 0:
+        return
+    if velocidade <= 0:
+        raise ValueError("Velocidade do anexo deve ser positiva")
+ 
+    if potencia is None:
+        # Caminho antigo: nenhuma alteracao na mecanica ja calibrada.
+        await motor.run_for_degrees(porta, graus, velocidade)
+        return
+ 
+    if potencia < 5 or potencia > 100:
+        raise ValueError("Potencia deve estar entre 5 e 100 (%)")
+ 
+    sentido = 1 if graus > 0 else -1
+    alvo = abs(graus)
+    pwm_maximo = int(potencia * 100)# 100% -> 10000
+    pwm = min(pwm_maximo, max(800, int(velocidade * 5)))
+    if timeout_ms is None:
+        # Margem grande: a potencia pode limitar o alcance da velocidade.
+        timeout_ms = max(1500, int(alvo * 3000 / velocidade) + 1000)
+ 
+    motor.reset_relative_position(porta, 0)
+    inicio_ms = time.ticks_ms()
+    ultimo_avanco_ms = inicio_ms
+    ultima_posicao = 0
+ 
+    try:
+        while True:
+            agora_ms = time.ticks_ms()
+            posicao = sentido * motor.relative_position(porta)
+            restante = alvo - posicao
+ 
+            # Tolerancia de 2 graus do eixo do motor.
+            if restante <= 2:
+                break
+ 
+            if time.ticks_diff(agora_ms, inicio_ms) >= timeout_ms:
+                raise RuntimeError("TIMEOUT no motor do anexo")
+ 
+            # Protege contra anexo preso, obstaculo ou potencia insuficiente.
+            if posicao >= ultima_posicao + 2:
+                ultima_posicao = posicao
+                ultimo_avanco_ms = agora_ms
+            elif time.ticks_diff(agora_ms, ultimo_avanco_ms) >= 800:
+                raise RuntimeError("Anexo sem movimento: verificar travamento")
+ 
+            # Pede menos velocidade perto do alvo para reduzir ultrapassagem.
+            zona_frenagem = max(35, int(velocidade * 0.18))
+            velocidade_alvo = velocidade
+            if restante < zona_frenagem:
+                velocidade_alvo = max(45, int(velocidade * restante / zona_frenagem))
+ 
+            # Regulacao PWM: aumenta ou reduz conforme a
+            # velocidade observada, sem passar do teto de potencia.
+            velocidade_atual = sentido * motor.velocity(porta)
+            erro_velocidade = velocidade_alvo - velocidade_atual
+            pwm += int(erro_velocidade)
+            pwm = max(0, min(pwm_maximo, pwm))
+ 
+            motor.set_duty_cycle(porta, int(sentido * pwm))
+            await runloop.sleep_ms(20)
+    finally:
+        # Para tambem em erros, travamentos e timeouts.
+        motor.stop(porta, stop=motor.BRAKE)
+ 
+ 
+async def anexoe(graus, velocidade=150, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_E, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+async def anexob(graus, velocidade=250, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_B, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+ 
+# =========================================================
+ 
+# CALCULAR TEMPO TEÓRICO
+ 
+# =========================================================
+ 
+def calcular_tempo(graus, velocidade=500):
+ 
+    return int((abs(graus) / velocidade) * 1000)
+ 
+ 
+# =========================================================
+ 
+# CURVA PD COM GIROSCÓPIO
+ 
+# =========================================================
+ 
+async def girar(
+ 
+    k,
+ 
+    kp=0.48,
+ 
+    kd=37.5,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=100,
+ 
+    tolerancia=1,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        # Margem larga para que os giros PD calibrados nao sejam cortados cedo.
+ 
+        timeout_ms = 2500 + int(abs(k) * 65)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 360/360# C É UMA CONSTANTE DE ERRO PARA TER MAIS EXATIDÃO NO DIA
+ 
+    angulo = k*c
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    erro_anterior = angulo
+ 
+    leitura_anterior = motion_sensor.tilt_angles()[0] / 10
+ 
+    angulo_acumulado = 0
+ 
+    estavel = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girar", timeout_ms)
+ 
+        leitura = motion_sensor.tilt_angles()[0] / 10
+ 
+        diferenca = leitura - leitura_anterior
+ 
+        # Corrige passagem entre +180 e -180
+ 
+        if diferenca > 180:
+ 
+            diferenca -= 360
+ 
+        elif diferenca < -180:
+ 
+            diferenca += 360
+ 
+        angulo_acumulado += diferenca
+ 
+        leitura_anterior = leitura
+ 
+        erro = angulo - angulo_acumulado
+ 
+        # Confirma chegada ao ângulo
+ 
+        if abs(erro) <= tolerancia:
+ 
+            estavel += 1
+ 
+            if estavel >= 5:
+ 
+                break
+ 
+        else:
+ 
+            estavel = 0
+ 
+        # Controle PD
+ 
+        proporcional = kp * erro
+ 
+        derivativo = kd * (erro - erro_anterior)
+ 
+        controle = proporcional + derivativo
+ 
+        # Velocidade máxima
+ 
+        if controle > velocidade_max:
+ 
+            controle = velocidade_max
+ 
+        elif controle < -velocidade_max:
+ 
+            controle = -velocidade_max
+ 
+        # Velocidade mínima
+ 
+        if abs(controle) < velocidade_min:
+ 
+            if controle > 0:
+ 
+                controle = velocidade_min
+ 
+            elif controle < 0:
+ 
+                controle = -velocidade_min
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(-controle),
+ 
+            int(controle)
+ 
+        )
+ 
+        erro_anterior = erro
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# GIRO RAPIDO NO PROPRIO EIXO
+ 
+# =========================================================
+ 
+async def girarr(k, velocidade=1000, tolerancia=3, timeout_ms=None):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 1800 + int(abs(k) * 40)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(50)
+ 
+    if k == 0:
+ 
+        return
+ 
+    sentido = 1 if k > 0 else -1
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girarr", timeout_ms)
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        if abs(yaw) >= abs(k) - tolerancia:
+ 
+            break
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            -velocidade * sentido,
+ 
+            velocidade * sentido
+ 
+        )
+ 
+        await runloop.sleep_ms(5)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andar(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=2,
+ 
+    kd_reto=17,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=400,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+async def andarx(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=1,
+ 
+    kd_reto=22,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=400,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+# ADIÇÃO
+ 
+# ==============a===========================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andarl(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=25,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=150,
+ 
+    velocidade_min=100,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+async def andarr(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=1,
+ 
+    kd_reto=10,
+ 
+    velocidade_max=1000,
+ 
+    velocidade_min=800,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# CONVERSÃO DE DISTÂNCIA
+ 
+# =========================================================
+ 
+# RAIO DA RODA = 4 CM
+ 
+# 360 graus = 8PI cm
+ 
+# 1 cm ≈ 360/8PI graus
+ 
+ 
+ 
+# =======================
+async def main():
+    motion_sensor.reset_yaw(0)
+    await andarx(79.5)## 67
+    yaw, pitch, roll = motion_sensor.tilt_angles()
+    print(yaw) ## se é positivo ta pra esquerda
+    await girar(-yaw)
+    await anexoe(400, velocidade=200, potencia=90)
+    await andar(-4)
+    await anexoe(-400, velocidade=550, potencia=100)
+    await andar(6)
+    await anexoe(320, velocidade=900, potencia=100)
+    await andar(-2.5)
+    await girar(58)
+    await anexob(500, velocidade=100, potencia=40)
+    await andarl(6)
+    await anexob(-270, velocidade=250, potencia=90)
+    await andar(-8)
+    await girarr(80)
+    await andarr(70)
+runloop.run(main())
+ 
+Saída_2_0312.llsp3
+ 
+SAIDA5 OFICIAL FINAL MANHA DE 0412.llsp3
+ 
+Feedback.pdf
+ 
+Saída_2_0412.llsp3
+ 
+🤖 COMUNICADO INTERNO – EQUIPES DE ROBÓTICA ⚙️ 
+📅 Data: 04 de dezembro de 2026
+ 📌 Assunto: Apresentação, validação e finalização dos portfólios 💻
+ 
+Pessoal, bom dia! 🚀
+Para garantir que toda a nossa documentação esteja impecável para o torneio 🏆, hoje, 04/12, realizaremos a etapa final de revisão dos portfólios de todas as equipes. 🛠️
+Sigam o fluxo abaixo para a entrega de hoje:
+🎤 Apresentação interna: Cada equipe deverá apresentar a versão atual do seu portfólio para o grupo, permitindo a troca de feedbacks e ajustes finais. 💡
+✅ Validação: Após os apontamentos e a revisão conjunta, o material passará pela validação final. 🔍
+📄 Fechamento e envio: Com o portfólio validado, a equipe deve gerar o arquivo finalizado em formato Portable Document Format e disponibilizá-lo imediatamente para impressão ainda hoje. 🖨️⚡
+Conto com a agilidade e o comprometimento de todos para cumprirmos esse prazo sem imprevistos! 💪🤖
+Atenciosamente,
+Prof.ª Juliana 👩‍🏫⚙️
+ 
+from hub import port, motion_sensor
+ 
+import motor_pair
+ 
+import motor, math
+import runloop
+ 
+import time
+ 
+ 
+# =========================================================
+ 
+# CONFIGURAÇÃO DOS MOTORESsaida4
+ 
+# =========================================================
+ 
+MOTORES = motor_pair.PAIR_1
+ 
+# Motores das rodas
+ 
+# Motor esquerdo = A / Motor direito = E
+ 
+motor_pair.pair(MOTORES, port.A, port.E)
+ 
+# Motores dos anexos
+ 
+PORTA_ANEXO_E = port.F
+ 
+PORTA_ANEXO_B = port.B
+ 
+ 
+# =========================================================
+ 
+# PARAR OS MOTORES
+ 
+# =========================================================
+ 
+async def parar():
+ 
+    motor_pair.stop(MOTORES)
+ 
+    await runloop.sleep_ms(50)
+ 
+ 
+# =========================================================
+ 
+# PROTECAO: TIMEOUT DOS MOVIMENTOS DAS RODAS
+ 
+# =========================================================
+ 
+def tempo_esgotado(inicio_ms, limite_ms):
+ 
+    # ticks_diff evita problemas quando o relogio interno reinicia a contagem.
+ 
+    return time.ticks_diff(time.ticks_ms(), inicio_ms) >= limite_ms
+ 
+ 
+async def abortar_por_timeout(nome, limite_ms):
+ 
+    # Para antes de abortar para nao continuar empurrando a missao.
+ 
+    await parar()
+ 
+    print("TIMEOUT em", nome, "- limite:", limite_ms, "ms")
+ 
+    raise RuntimeError("Movimento interrompido por timeout: " + nome)
+ 
+# =========================================================
+ 
+# MOTORES DOS ANEXOS
+ 
+# =========================================================
+ 
+async def mover_anexo(porta, graus, velocidade, potencia=None, timeout_ms=None):
+    if graus == 0:
+        return
+    if velocidade <= 0:
+        raise ValueError("Velocidade do anexo deve ser positiva")
+ 
+    if potencia is None:
+        # Caminho antigo: nenhuma alteracao na mecanica ja calibrada.
+        await motor.run_for_degrees(porta, graus, velocidade)
+        return
+ 
+    if potencia < 5 or potencia > 100:
+        raise ValueError("Potencia deve estar entre 5 e 100 (%)")
+ 
+    sentido = 1 if graus > 0 else -1
+    alvo = abs(graus)
+    pwm_maximo = int(potencia * 100)# 100% -> 10000
+    pwm = min(pwm_maximo, max(800, int(velocidade * 5)))
+    if timeout_ms is None:
+        # Margem grande: a potencia pode limitar o alcance da velocidade.
+        timeout_ms = max(1500, int(alvo * 3000 / velocidade) + 1000)
+ 
+    motor.reset_relative_position(porta, 0)
+    inicio_ms = time.ticks_ms()
+    ultimo_avanco_ms = inicio_ms
+    ultima_posicao = 0
+ 
+    try:
+        while True:
+            agora_ms = time.ticks_ms()
+            posicao = sentido * motor.relative_position(porta)
+            restante = alvo - posicao
+ 
+            # Tolerancia de 2 graus do eixo do motor.
+            if restante <= 2:
+                break
+ 
+            if time.ticks_diff(agora_ms, inicio_ms) >= timeout_ms:
+                raise RuntimeError("TIMEOUT no motor do anexo")
+ 
+            # Protege contra anexo preso, obstaculo ou potencia insuficiente.
+            if posicao >= ultima_posicao + 2:
+                ultima_posicao = posicao
+                ultimo_avanco_ms = agora_ms
+            elif time.ticks_diff(agora_ms, ultimo_avanco_ms) >= 800:
+                raise RuntimeError("Anexo sem movimento: verificar travamento")
+ 
+            # Pede menos velocidade perto do alvo para reduzir ultrapassagem.
+            zona_frenagem = max(35, int(velocidade * 0.18))
+            velocidade_alvo = velocidade
+            if restante < zona_frenagem:
+                velocidade_alvo = max(45, int(velocidade * restante / zona_frenagem))
+ 
+            # Regulacao PWM: aumenta ou reduz conforme a
+            # velocidade observada, sem passar do teto de potencia.
+            velocidade_atual = sentido * motor.velocity(porta)
+            erro_velocidade = velocidade_alvo - velocidade_atual
+            pwm += int(erro_velocidade)
+            pwm = max(0, min(pwm_maximo, pwm))
+ 
+            motor.set_duty_cycle(porta, int(sentido * pwm))
+            await runloop.sleep_ms(20)
+    finally:
+        # Para tambem em erros, travamentos e timeouts.
+        motor.stop(porta, stop=motor.BRAKE)
+ 
+ 
+async def anexoe(graus, velocidade=150, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_E, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+async def anexob(graus, velocidade=250, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_B, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+ 
+# =========================================================
+ 
+# CALCULAR TEMPO TEÓRICO
+ 
+# =========================================================
+ 
+def calcular_tempo(graus, velocidade=500):
+ 
+    return int((abs(graus) / velocidade) * 1000)
+ 
+ 
+# =========================================================
+ 
+# CURVA PD COM GIROSCÓPIO
+ 
+# =========================================================
+ 
+async def girar(
+ 
+    k,
+ 
+    kp=0.48,
+ 
+    kd=37.5,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=100,
+ 
+    tolerancia=1,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        # Margem larga para que os giros PD calibrados nao sejam cortados cedo.
+ 
+        timeout_ms = 2500 + int(abs(k) * 65)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 360/360# C É UMA CONSTANTE DE ERRO PARA TER MAIS EXATIDÃO NO DIA
+ 
+    angulo = k*c
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    erro_anterior = angulo
+ 
+    leitura_anterior = motion_sensor.tilt_angles()[0] / 10
+ 
+    angulo_acumulado = 0
+ 
+    estavel = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girar", timeout_ms)
+ 
+        leitura = motion_sensor.tilt_angles()[0] / 10
+ 
+        diferenca = leitura - leitura_anterior
+ 
+        # Corrige passagem entre +180 e -180
+ 
+        if diferenca > 180:
+ 
+            diferenca -= 360
+ 
+        elif diferenca < -180:
+ 
+            diferenca += 360
+ 
+        angulo_acumulado += diferenca
+ 
+        leitura_anterior = leitura
+ 
+        erro = angulo - angulo_acumulado
+ 
+        # Confirma chegada ao ângulo
+ 
+        if abs(erro) <= tolerancia:
+ 
+            estavel += 1
+ 
+            if estavel >= 5:
+ 
+                break
+ 
+        else:
+ 
+            estavel = 0
+ 
+        # Controle PD
+ 
+        proporcional = kp * erro
+ 
+        derivativo = kd * (erro - erro_anterior)
+ 
+        controle = proporcional + derivativo
+ 
+        # Velocidade máxima
+ 
+        if controle > velocidade_max:
+ 
+            controle = velocidade_max
+ 
+        elif controle < -velocidade_max:
+ 
+            controle = -velocidade_max
+ 
+        # Velocidade mínima
+ 
+        if abs(controle) < velocidade_min:
+ 
+            if controle > 0:
+ 
+                controle = velocidade_min
+ 
+            elif controle < 0:
+ 
+                controle = -velocidade_min
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(-controle),
+ 
+            int(controle)
+ 
+        )
+ 
+        erro_anterior = erro
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# GIRO RAPIDO NO PROPRIO EIXO
+ 
+# =========================================================
+ 
+async def girarr(k, velocidade=1000, tolerancia=3, timeout_ms=None):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 1800 + int(abs(k) * 40)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(50)
+ 
+    if k == 0:
+ 
+        return
+ 
+    sentido = 1 if k > 0 else -1
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girarr", timeout_ms)
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        if abs(yaw) >= abs(k) - tolerancia:
+ 
+            break
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            -velocidade * sentido,
+ 
+            velocidade * sentido
+ 
+        )
+ 
+        await runloop.sleep_ms(5)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andar(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=2,
+ 
+    kd_reto=17,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=400,
+ 
+    desaceleracao=4.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+async def andarx(
+ 
+    k,
+ 
+    kp_dist=50,
+ 
+    kd_dist=50,
+ 
+    kp_reto=25,
+ 
+    kd_reto=25,
+    velocidade_max=500,
+ 
+    velocidade_min=300,
+ 
+    desaceleracao=5.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+# ADIÇÃO
+ 
+# ==============a===========================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andarl(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=25,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=150,
+ 
+    velocidade_min=100,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+async def andarr(
+ 
+    k,
+ 
+    kp_dist=5,
+ 
+    kd_dist=10,
+ 
+    kp_reto=1,
+ 
+    kd_reto=10,
+ 
+    velocidade_max=1000,
+ 
+    velocidade_min=800,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# CONVERSÃO DE DISTÂNCIA
+ 
+# =========================================================
+ 
+# RAIO DA RODA = 4 CM
+ 
+# 360 graus = 8PI cm
+ 
+# 1 cm ≈ 360/8PI graus
+ 
+ 
+ 
+# =======================
+async def main():
+    motion_sensor.reset_yaw(0)
+    await andarx(80.4)## 67
+    await anexoe(400, velocidade=195, potencia=100)
+    await andar(-3)
+    await anexoe(-400, velocidade=950, potencia=100)
+    await andarl(7.75)
+    await anexoe(320, velocidade=900, potencia=100)
+    await andar(-1)
+    await girar(55)
+    await anexob(500, velocidade=100, potencia=40)
+    await andarl(3.25)
+    await anexob(-270, velocidade=250, potencia=90)
+    await andar(-5)
+    await girarr(50)
+    await andarr(70)
+runloop.run(main())
+ 
+from hub import port, motion_sensor
+ 
+import motor_pair
+ 
+import motor, math
+import runloop
+ 
+import time
+ 
+ 
+# =========================================================
+ 
+# CONFIGURAÇÃO DOS MOTORESsaida2
+ 
+# =========================================================
+ 
+MOTORES = motor_pair.PAIR_1
+ 
+# Motores das rodas
+ 
+# Motor esquerdo = A / Motor direito = E
+ 
+motor_pair.pair(MOTORES, port.A, port.E)
+ 
+# Motores dos anexos
+ 
+PORTA_ANEXO_E = port.F
+ 
+PORTA_ANEXO_B = port.B
+ 
+ 
+# =========================================================
+ 
+# PARAR OS MOTORES
+ 
+# =========================================================
+ 
+async def parar():
+ 
+    motor_pair.stop(MOTORES)
+ 
+    await runloop.sleep_ms(50)
+ 
+ 
+# =========================================================
+ 
+# PROTECAO: TIMEOUT DOS MOVIMENTOS DAS RODAS
+ 
+# =========================================================
+ 
+def tempo_esgotado(inicio_ms, limite_ms):
+ 
+    # ticks_diff evita problemas quando o relogio interno reinicia a contagem.
+ 
+    return time.ticks_diff(time.ticks_ms(), inicio_ms) >= limite_ms
+ 
+ 
+async def abortar_por_timeout(nome, limite_ms):
+ 
+    # Para antes de abortar para nao continuar empurrando a missao.
+ 
+    await parar()
+ 
+    print("TIMEOUT em", nome, "- limite:", limite_ms, "ms")
+ 
+    raise RuntimeError("Movimento interrompido por timeout: " + nome)
+ 
+# =========================================================
+ 
+# MOTORES DOS ANEXOS
+ 
+# =========================================================
+ 
+async def anexoe(graus, velocidade=500):
+ 
+    await motor.run_for_degrees(
+ 
+        PORTA_ANEXO_E,
+ 
+        graus,
+ 
+        velocidade
+ 
+    )
+ 
+ 
+async def anexod(graus, velocidade=500):
+ 
+    await motor.run_for_degrees(
+ 
+        PORTA_ANEXO_B,
+ 
+        graus,
+ 
+        velocidade
+ 
+    )
+ 
+ 
+# =========================================================
+ 
+# CALCULAR TEMPO TEÓRICO
+ 
+# =========================================================
+ 
+def calcular_tempo(graus, velocidade=500):
+ 
+    return int((abs(graus) / velocidade) * 1000)
+ 
+ 
+# =========================================================
+ 
+# CURVA PD COM GIROSCÓPIO
+ 
+# =========================================================
+ 
+async def girar(
+ 
+    k,
+ 
+    kp=0.38,
+ 
+    kd=16,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=100,
+ 
+    tolerancia=1,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        # Margem larga para que os giros PD calibrados nao sejam cortados cedo.
+ 
+        timeout_ms = 2500 + int(abs(k) * 65)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 360/360# C É UMA CONSTANTE DE ERRO PARA TER MAIS EXATIDÃO NO DIA
+ 
+    angulo = k*c
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    erro_anterior = angulo
+ 
+    leitura_anterior = motion_sensor.tilt_angles()[0] / 10
+ 
+    angulo_acumulado = 0
+ 
+    estavel = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girar", timeout_ms)
+ 
+        leitura = motion_sensor.tilt_angles()[0] / 10
+ 
+        diferenca = leitura - leitura_anterior
+ 
+        # Corrige passagem entre +180 e -180
+ 
+        if diferenca > 180:
+ 
+            diferenca -= 360
+ 
+        elif diferenca < -180:
+ 
+            diferenca += 360
+ 
+        angulo_acumulado += diferenca
+ 
+        leitura_anterior = leitura
+ 
+        erro = angulo - angulo_acumulado
+ 
+        # Confirma chegada ao ângulo
+ 
+        if abs(erro) <= tolerancia:
+ 
+            estavel += 1
+ 
+            if estavel >= 5:
+ 
+                break
+ 
+        else:
+ 
+            estavel = 0
+ 
+        # Controle PD
+ 
+        proporcional = kp * erro
+ 
+        derivativo = kd * (erro - erro_anterior)
+ 
+        controle = proporcional + derivativo
+ 
+        # Velocidade máxima
+ 
+        if controle > velocidade_max:
+ 
+            controle = velocidade_max
+ 
+        elif controle < -velocidade_max:
+ 
+            controle = -velocidade_max
+ 
+        # Velocidade mínima
+ 
+        if abs(controle) < velocidade_min:
+ 
+            if controle > 0:
+ 
+                controle = velocidade_min
+ 
+            elif controle < 0:
+ 
+                controle = -velocidade_min
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(-controle),
+ 
+            int(controle)
+ 
+        )
+ 
+        erro_anterior = erro
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# GIRO RAPIDO NO PROPRIO EIXO
+ 
+# =========================================================
+ 
+async def girarr(k, velocidade=1000, tolerancia=3, timeout_ms=None):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 1800 + int(abs(k) * 40)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(50)
+ 
+    if k == 0:
+ 
+        return
+ 
+    sentido = 1 if k > 0 else -1
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girarr", timeout_ms)
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        if abs(yaw) >= abs(k) - tolerancia:
+ 
+            break
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            -velocidade * sentido,
+ 
+            velocidade * sentido
+ 
+        )
+ 
+        await runloop.sleep_ms(5)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andar(
+ 
+    k,
+ 
+    kp_dist=2,
+ 
+    kd_dist=20,
+ 
+    kp_reto=2,
+ 
+    kd_reto=20,
+ 
+    velocidade_max=600,
+ 
+    velocidade_min=200,
+ 
+    desaceleracao=3.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 180)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andar", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# ADIÇÃO
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andarl(
+ 
+    k,
+ 
+    kp_dist=2,
+ 
+    kd_dist=20,
+ 
+    kp_reto=2,
+ 
+    kd_reto=20,
+ 
+    velocidade_max=300,
+ 
+    velocidade_min=100,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# CONVERSÃO DE DISTÂNCIA
+ 
+# =========================================================
+ 
+# RAIO DA RODA = 4 CM
+ 
+# 360 graus = 8PI cm
+ 
+# 1 cm ≈ 360/8PI graus
+ 
+ 
+# =========================================================
+ 
+# PROGRAMA PRINCIPAL
+ 
+# =========================================================
+ 
+async def main():
+ 
+    time.sleep(1)
+ 
+    await andar(45)
+ 
+    await girar(10)
+ 
+    await andar(16)
+ 
+    await girar(8)
+ 
+    await andarl(7)
+ 
+    await andar(-1)
+ 
+    await girarr(33)
+ 
+    await girar(-50)
+ 
+    await andar(-70)
+runloop.run(main())
+ 
+ 
+ 
+ 
+ 
+from hub import port, motion_sensor
+ 
+import motor_pair
+ 
+import motor, math
+import runloop
+ 
+import time
+ 
+ 
+# =========================================================
+ 
+# CONFIGURAÇÃO DOS MOTORESsaida4
+ 
+# =========================================================
+ 
+MOTORES = motor_pair.PAIR_1
+ 
+# Motores das rodas
+ 
+# Motor esquerdo = A / Motor direito = E
+ 
+motor_pair.pair(MOTORES, port.A, port.E)
+ 
+# Motores dos anexos
+ 
+PORTA_ANEXO_E = port.F
+ 
+PORTA_ANEXO_B = port.B
+ 
+ 
+# =========================================================
+ 
+# PARAR OS MOTORES
+ 
+# =========================================================
+ 
+async def parar():
+ 
+    motor_pair.stop(MOTORES)
+ 
+    await runloop.sleep_ms(50)
+ 
+ 
+# =========================================================
+ 
+# PROTECAO: TIMEOUT DOS MOVIMENTOS DAS RODAS
+ 
+# =========================================================
+ 
+def tempo_esgotado(inicio_ms, limite_ms):
+ 
+    # ticks_diff evita problemas quando o relogio interno reinicia a contagem.
+ 
+    return time.ticks_diff(time.ticks_ms(), inicio_ms) >= limite_ms
+ 
+ 
+async def abortar_por_timeout(nome, limite_ms):
+ 
+    # Para antes de abortar para nao continuar empurrando a missao.
+ 
+    await parar()
+ 
+    print("TIMEOUT em", nome, "- limite:", limite_ms, "ms")
+ 
+    raise RuntimeError("Movimento interrompido por timeout: " + nome)
+ 
+# =========================================================
+ 
+# MOTORES DOS ANEXOS
+ 
+# =========================================================
+ 
+async def mover_anexo(porta, graus, velocidade, potencia=None, timeout_ms=None):
+    if graus == 0:
+        return
+    if velocidade <= 0:
+        raise ValueError("Velocidade do anexo deve ser positiva")
+ 
+    if potencia is None:
+        # Caminho antigo: nenhuma alteracao na mecanica ja calibrada.
+        await motor.run_for_degrees(porta, graus, velocidade)
+        return
+ 
+    if potencia < 5 or potencia > 100:
+        raise ValueError("Potencia deve estar entre 5 e 100 (%)")
+ 
+    sentido = 1 if graus > 0 else -1
+    alvo = abs(graus)
+    pwm_maximo = int(potencia * 100)# 100% -> 10000
+    pwm = min(pwm_maximo, max(800, int(velocidade * 5)))
+    if timeout_ms is None:
+        # Margem grande: a potencia pode limitar o alcance da velocidade.
+        timeout_ms = max(1500, int(alvo * 3000 / velocidade) + 1000)
+ 
+    motor.reset_relative_position(porta, 0)
+    inicio_ms = time.ticks_ms()
+    ultimo_avanco_ms = inicio_ms
+    ultima_posicao = 0
+ 
+    try:
+        while True:
+            agora_ms = time.ticks_ms()
+            posicao = sentido * motor.relative_position(porta)
+            restante = alvo - posicao
+ 
+            # Tolerancia de 2 graus do eixo do motor.
+            if restante <= 2:
+                break
+ 
+            if time.ticks_diff(agora_ms, inicio_ms) >= timeout_ms:
+                raise RuntimeError("TIMEOUT no motor do anexo")
+ 
+            # Protege contra anexo preso, obstaculo ou potencia insuficiente.
+            if posicao >= ultima_posicao + 2:
+                ultima_posicao = posicao
+                ultimo_avanco_ms = agora_ms
+            elif time.ticks_diff(agora_ms, ultimo_avanco_ms) >= 800:
+                raise RuntimeError("Anexo sem movimento: verificar travamento")
+ 
+            # Pede menos velocidade perto do alvo para reduzir ultrapassagem.
+            zona_frenagem = max(35, int(velocidade * 0.18))
+            velocidade_alvo = velocidade
+            if restante < zona_frenagem:
+                velocidade_alvo = max(45, int(velocidade * restante / zona_frenagem))
+ 
+            # Regulacao PWM: aumenta ou reduz conforme a
+            # velocidade observada, sem passar do teto de potencia.
+            velocidade_atual = sentido * motor.velocity(porta)
+            erro_velocidade = velocidade_alvo - velocidade_atual
+            pwm += int(erro_velocidade)
+            pwm = max(0, min(pwm_maximo, pwm))
+ 
+            motor.set_duty_cycle(porta, int(sentido * pwm))
+            await runloop.sleep_ms(20)
+    finally:
+        # Para tambem em erros, travamentos e timeouts.
+        motor.stop(porta, stop=motor.BRAKE)
+ 
+ 
+async def anexoe(graus, velocidade=150, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_E, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+async def anexob(graus, velocidade=250, potencia=None, timeout_ms=None):
+    await mover_anexo(PORTA_ANEXO_B, graus, velocidade, potencia, timeout_ms)
+ 
+ 
+ 
+# =========================================================
+ 
+# CALCULAR TEMPO TEÓRICO
+ 
+# =========================================================
+ 
+def calcular_tempo(graus, velocidade=500):
+ 
+    return int((abs(graus) / velocidade) * 1000)
+ 
+ 
+# =========================================================
+ 
+# CURVA PD COM GIROSCÓPIO
+ 
+# =========================================================
+ 
+async def girar(
+ 
+    k,
+ 
+    kp=0.48,
+ 
+    kd=37.5,
+ 
+    velocidade_max=500,
+ 
+    velocidade_min=100,
+ 
+    tolerancia=1,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        # Margem larga para que os giros PD calibrados nao sejam cortados cedo.
+ 
+        timeout_ms = 2500 + int(abs(k) * 65)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 360/360# C É UMA CONSTANTE DE ERRO PARA TER MAIS EXATIDÃO NO DIA
+ 
+    angulo = k*c
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    erro_anterior = angulo
+ 
+    leitura_anterior = motion_sensor.tilt_angles()[0] / 10
+ 
+    angulo_acumulado = 0
+ 
+    estavel = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girar", timeout_ms)
+ 
+        leitura = motion_sensor.tilt_angles()[0] / 10
+ 
+        diferenca = leitura - leitura_anterior
+ 
+        # Corrige passagem entre +180 e -180
+ 
+        if diferenca > 180:
+ 
+            diferenca -= 360
+ 
+        elif diferenca < -180:
+ 
+            diferenca += 360
+ 
+        angulo_acumulado += diferenca
+ 
+        leitura_anterior = leitura
+ 
+        erro = angulo - angulo_acumulado
+ 
+        # Confirma chegada ao ângulo
+ 
+        if abs(erro) <= tolerancia:
+ 
+            estavel += 1
+ 
+            if estavel >= 5:
+ 
+                break
+ 
+        else:
+ 
+            estavel = 0
+ 
+        # Controle PD
+ 
+        proporcional = kp * erro
+ 
+        derivativo = kd * (erro - erro_anterior)
+ 
+        controle = proporcional + derivativo
+ 
+        # Velocidade máxima
+ 
+        if controle > velocidade_max:
+ 
+            controle = velocidade_max
+ 
+        elif controle < -velocidade_max:
+ 
+            controle = -velocidade_max
+ 
+        # Velocidade mínima
+ 
+        if abs(controle) < velocidade_min:
+ 
+            if controle > 0:
+ 
+                controle = velocidade_min
+ 
+            elif controle < 0:
+ 
+                controle = -velocidade_min
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(-controle),
+ 
+            int(controle)
+ 
+        )
+ 
+        erro_anterior = erro
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# GIRO RAPIDO NO PROPRIO EIXO
+ 
+# =========================================================
+ 
+async def girarr(k, velocidade=1000, tolerancia=3, timeout_ms=None):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 1800 + int(abs(k) * 40)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(50)
+ 
+    if k == 0:
+ 
+        return
+ 
+    sentido = 1 if k > 0 else -1
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("girarr", timeout_ms)
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        if abs(yaw) >= abs(k) - tolerancia:
+ 
+            break
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            -velocidade * sentido,
+ 
+            velocidade * sentido
+ 
+        )
+ 
+        await runloop.sleep_ms(5)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andar(
+ 
+   k,
+ 
+    kp_dist=2,
+ 
+    kd_dist=20,
+ 
+    kp_reto=1.5,
+ 
+    kd_reto=20,
+ 
+    velocidade_max=600,
+ 
+    velocidade_min=200,
+ 
+    desaceleracao=3.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 180)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andar", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# ADIÇÃO
+ 
+# =========================================================
+ 
+# ANDAR RETO
+ 
+# ENCODER + PD DISTÂNCIA + DESACELERAÇÃO + PD DIREÇÃO
+ 
+# =========================================================
+ 
+async def andarl(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=25,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=150,
+ 
+    velocidade_min=100,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+async def andarl2(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=25,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=110,
+ 
+    velocidade_min=50,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+async def andarr(
+ 
+    k,
+ 
+    kp_dist=3,
+ 
+    kd_dist=20,
+ 
+    kp_reto=3,
+ 
+    kd_reto=30,
+ 
+    velocidade_max=1300,
+ 
+    velocidade_min=950,
+ 
+    desaceleracao=2.0,
+ 
+    timeout_ms=None
+ 
+):
+ 
+    if timeout_ms is None:
+ 
+        timeout_ms = 3000 + int(abs(k) * 250)
+ 
+    inicio_ms = time.ticks_ms()
+ 
+    c = 30/33.5
+ 
+    angulo = (45/math.pi)*k*c
+ 
+    # Zera os encoders
+ 
+    motor.reset_relative_position(port.A, 0)
+ 
+    motor.reset_relative_position(port.E, 0)
+ 
+    # Zera o giroscópio
+ 
+    motion_sensor.reset_yaw(0)
+ 
+    await runloop.sleep_ms(100)
+ 
+    alvo = abs(angulo)
+ 
+    erro_dist_anterior = alvo
+ 
+    erro_reto_anterior = 0
+ 
+    while True:
+ 
+        if tempo_esgotado(inicio_ms, timeout_ms):
+ 
+            await abortar_por_timeout("andarl", timeout_ms)
+ 
+        # =====================================================
+ 
+        # ENCODERS
+ 
+        # =====================================================
+ 
+        posicao_esquerda = abs(
+ 
+            motor.relative_position(port.A)
+ 
+        )
+ 
+        posicao_direita = abs(
+ 
+            motor.relative_position(port.E)
+ 
+        )
+ 
+        posicao_media = (
+ 
+            posicao_esquerda + posicao_direita
+ 
+        ) / 2
+ 
+        # Chegou ou ultrapassou o alvo
+ 
+        if posicao_media >= alvo:
+ 
+            break
+ 
+        erro_dist = alvo - posicao_media
+ 
+        # =====================================================
+ 
+        # PD DE DISTÂNCIA
+ 
+        # =====================================================
+ 
+        proporcional_dist = kp_dist * erro_dist
+ 
+        derivativo_dist = kd_dist * (
+ 
+            erro_dist - erro_dist_anterior
+ 
+        )
+ 
+        velocidade = (
+ 
+            proporcional_dist +
+ 
+            derivativo_dist
+ 
+        )
+ 
+        # =====================================================
+ 
+        # DESACELERAÇÃO
+ 
+        # =====================================================
+ 
+        velocidade_desacelerada = (
+ 
+            erro_dist * desaceleracao
+ 
+        )
+ 
+        if velocidade_desacelerada < velocidade_max:
+ 
+            velocidade = min(
+ 
+                abs(velocidade),
+ 
+                velocidade_desacelerada
+ 
+            )
+ 
+        # =====================================================
+ 
+        # LIMITES DE VELOCIDADE
+ 
+        # =====================================================
+ 
+        if velocidade > velocidade_max:
+ 
+            velocidade = velocidade_max
+ 
+        if velocidade < velocidade_min:
+ 
+            velocidade = velocidade_min
+ 
+        # =====================================================
+ 
+        # SENTIDO DO MOVIMENTO
+ 
+        # =====================================================
+ 
+        if angulo < 0:
+ 
+            velocidade = -abs(velocidade)
+ 
+        else:
+ 
+            velocidade = abs(velocidade)
+ 
+        # =====================================================
+ 
+        # GIROSCÓPIO
+ 
+        # =====================================================
+ 
+        yaw = motion_sensor.tilt_angles()[0] / 10
+ 
+        erro_reto = -yaw
+ 
+        # =====================================================
+ 
+        # PD DE DIREÇÃO
+ 
+        # =====================================================
+ 
+        proporcional_reto = kp_reto * erro_reto
+ 
+        derivativo_reto = kd_reto * (
+ 
+            erro_reto - erro_reto_anterior
+ 
+        )
+ 
+        correcao = (
+ 
+            proporcional_reto +
+ 
+            derivativo_reto
+ 
+        )
+ 
+        # =====================================================
+ 
+        # CORRIGIR TRAJETÓRIA
+ 
+        # =====================================================
+ 
+        motor_esquerdo = velocidade - correcao
+ 
+        motor_direito = velocidade + correcao
+ 
+        motor_esquerdo = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_esquerdo)
+ 
+        )
+ 
+        motor_direito = max(
+ 
+            -velocidade_max,
+ 
+            min(velocidade_max, motor_direito)
+ 
+        )
+ 
+        motor_pair.move_tank(
+ 
+            MOTORES,
+ 
+            int(motor_esquerdo),
+ 
+            int(motor_direito)
+ 
+        )
+ 
+        erro_dist_anterior = erro_dist
+ 
+        erro_reto_anterior = erro_reto
+ 
+        await runloop.sleep_ms(10)
+ 
+    await parar()
+ 
+ 
+# =========================================================
+ 
+# CONVERSÃO DE DISTÂNCIA
+ 
+# =========================================================
+ 
+# RAIO DA RODA = 4 CM
+ 
+# 360 graus = 8PI cm
+ 
+# 1 cm ≈ 360/8PI graus
+ 
+ 
+# =========================================================
+ 
+# PROGRAMA PRINCIPAL - SAÍDA 1
+async def main():
+    await andarl(1)
+    await girar(-43.7)
+    await andar(34.6)
+    time.sleep(0.25)
+    await andarl(-0.95)
+    await anexob(-130, potencia=60)
+    await andar(-11)
+    await girar(-42)
+    await andar(35)
+    await girar(87)
+    await anexob(-50, potencia=60)
+    await andar(28)
+    await girar(-92)
+    await andarr(21.5)
+    await andar(-10)
+    await girar(-67)
+    await andar(21.95)
+    await girar(69)
+    await andarl2(23)
+    await anexob(100, potencia=60)
+    await andar(15)
+    await girar(36)
+    await andarl(-1.4)
+    await anexob(-85, potencia=60)
+    await girar(-55)
+    await andarr(70)
+ 
+runloop.run(main())
+ 
+ 
+ 
+ 
+ 
